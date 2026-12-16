@@ -1,0 +1,18 @@
+{
+  "name": "meeting-crm-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP stdio server for Relay Meeting CRM Agent Control Layer",
+  "private": true,
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "meeting-crm-mcp": "./index.mjs"
+  },
+  "scripts": {
+    "start": "node index.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^3.25.0"
+  }
+}

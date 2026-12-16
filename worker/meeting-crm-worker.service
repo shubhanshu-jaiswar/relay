@@ -1,0 +1,18 @@
+[Unit]
+Description=Relay Meeting CRM Antigravity Summary Worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/meeting-crm-worker
+EnvironmentFile=/opt/meeting-crm-worker/.env
+ExecStart=/usr/bin/node /opt/meeting-crm-worker/worker.mjs
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=meeting-crm-worker
+
+[Install]
+WantedBy=multi-user.target

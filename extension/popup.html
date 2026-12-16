@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <style>
+      body { font-family: Inter, -apple-system, "Segoe UI", Roboto, sans-serif; width: 300px; margin: 0; padding: 18px; color: #101828; background: #fff; }
+      .brand { display: flex; align-items: center; gap: 10px; }
+      .brand img { width: 36px; height: 36px; border-radius: 10px; }
+      h1 { font-size: 16px; margin: 0; letter-spacing: -0.01em; }
+      .sub { font-size: 12px; color: #98a2b3; margin: 1px 0 0; }
+      p.desc { font-size: 12.5px; color: #475467; margin: 12px 0 0; line-height: 1.5; }
+      #timer { font-size: 34px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; margin: 14px 0 4px; }
+      #timer.rec { color: #d92d20; }
+      button { width: 100%; min-height: 46px; padding: 10px; font-size: 14px; font-weight: 600; border: 0; border-radius: 999px; cursor: pointer; }
+      #toggle { background: #d92d20; color: #fff; }
+      #toggle.stop { background: #101828; }
+      #toggle:disabled { opacity: .55; cursor: default; }
+      #status { font-size: 12.5px; color: #475467; margin-top: 12px; min-height: 18px; line-height: 1.45; }
+      #meetingLink { display: none; margin-top: 8px; font-size: 13px; font-weight: 600; color: #0b7a6e; }
+      .foot { margin-top: 14px; padding-top: 12px; border-top: 1px solid #eaecf0; font-size: 12.5px; }
+      .foot a { color: #475467; text-decoration: none; font-weight: 500; }
+      .foot a:hover { color: #0b7a6e; }
+    </style>
+  </head>
+  <body>
+    <div class="brand">
+      <img src="icons/icon-48.png" alt="" />
+      <div>
+        <h1>Relay</h1>
+        <p class="sub">Meeting Intelligence</p>
+      </div>
+    </div>
+    <p class="desc">Records this Meet tab (everyone) plus your mic, then Relay transcribes it and writes the MOM. No bot joins the call.</p>
+    <div id="timer">00:00</div>
+    <button id="toggle">Start recording</button>
+    <button id="retry" style="display:none;margin-top:8px;background:#0e9384;color:#fff">Retry upload (recording kept)</button>
+    <div id="status"></div>
+    <a href="#" id="meetingLink" target="_blank" rel="noreferrer">Open meeting in Relay</a>
+    <div class="foot"><a href="#" id="openCrm">Open Relay</a> &nbsp;·&nbsp; <a href="#" id="openOptions">Settings</a></div>
+    <script src="popup.js"></script>
+  </body>
+</html>
